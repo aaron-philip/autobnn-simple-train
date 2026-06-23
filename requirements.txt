@@ -1,0 +1,10 @@
+autobnn @ git+ssh://git@github.com/aaron-philip/autobnn-barrier.git
+numpy==1.26.4
+pandas==2.2.3
+matplotlib==3.9.2
+h5py==3.12.1
+jax==0.5.3
+jaxlib==0.5.3
+bayeux-ml==0.1.15
+oryx @ git+https://github.com/jax-ml/oryx.git@2619298bbda423ffb0923d69acaeb1cccd7d7e44
+protobuf==4.25.3

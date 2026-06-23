@@ -1,0 +1,5 @@
+.venv/
+output/
+bnn_output/
+*.pyc
+__pycache__/
