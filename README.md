@@ -28,14 +28,14 @@ Make sure SSH access works:
 ssh -T git@github.com
 ```
 
-Then create an environment and install:
+Then create an environment and install via conda:
 
 ```bash
-python -m venv .venv
-source .venv/bin/activate
-python -m pip install --upgrade pip
+conda create -n autobnn-simple python=3.10 pip
+conda activate autobnn-simple
 python -m pip install -r requirements.txt
 ```
+
 
 If your Python installation sees packages from `~/.local`, use a clean
 environment or set:
@@ -46,13 +46,6 @@ export PYTHONNOUSERSITE=1
 
 This avoids accidentally mixing incompatible JAX/Oryx/AutoBNN versions.
 
-If you prefer conda:
-
-```bash
-conda create -n autobnn-simple python=3.10 pip
-conda activate autobnn-simple
-python -m pip install -r requirements.txt
-```
 
 ## Quick Test
 
